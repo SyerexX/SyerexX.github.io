@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Góc của SysAdmin</title>
+    <link>https://github.com/SyerexX/SyerexX.github.io.git/posts/</link>
+    <description>Recent content in Posts on Góc của SysAdmin</description>
+    <generator>Hugo -- 0.155.2</generator>
+    <language>vi</language>
+    <lastBuildDate>Wed, 04 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://github.com/SyerexX/SyerexX.github.io.git/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chào thế giới! Tôi là SysAdmin</title>
+      <link>https://github.com/SyerexX/SyerexX.github.io.git/posts/fiststart/</link>
+      <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://github.com/SyerexX/SyerexX.github.io.git/posts/fiststart/</guid>
+      <description>&lt;p&gt;Đây là bài viết đầu tiên trên blog của tôi.&lt;/p&gt;
+&lt;p&gt;Hôm nay tôi đã học được cách cài:&lt;/p&gt;
+&lt;p&gt;- CentOS 7 (Dù nó đã chết)&lt;/p&gt;
+&lt;p&gt;- Nginx và PHP-FPM&lt;/p&gt;
+&lt;p&gt;- Và giờ là Hugo!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
